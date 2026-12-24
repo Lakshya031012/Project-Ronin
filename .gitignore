@@ -1,0 +1,9 @@
+
+# Godot generated cache
+.godot/
+
+# Mono / C# generated files
+.mono/
+
+# Exported builds
+builds/
