@@ -34,6 +34,17 @@ Planned:
 
 ![Day 1 Controller](screenshots/day-01-controller.png)
 
+### Day 2 — Japanese Forest Blockout
+
+![Day 2 Forest](screenshots/day-02-forest.png)
+
+Built the first environment for The Last Shrine:
+- Japanese cedar trees
+- Tree collision
+- Atmospheric fog
+- Forest rocks with collision
+- Initial forest layout
+
 ## Technology
 
 - Godot 4
