@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://cthripmxwhwdx"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xaetp"]
+top_radius = 0.35
+bottom_radius = 0.55
+height = 8.0
+radial_segments = 16
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4tb5h"]
+albedo_color = Color(0.28627452, 0.2, 0.15294118, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_7bv0s"]
+top_radius = 0.1
+bottom_radius = 1.5
+height = 3.5
+radial_segments = 32
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pep7m"]
+albedo_color = Color(0.14901961, 0.23921569, 0.16862746, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_td6lr"]
+albedo_color = Color(0.14901961, 0.23921569, 0.16862746, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bwfw4"]
+albedo_color = Color(0.14901961, 0.23921569, 0.16862746, 1)
+
+[node name="CedarTree" type="Node3D" unique_id=637315164]
+
+[node name="Trunk" type="MeshInstance3D" parent="." unique_id=305923092]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+mesh = SubResource("CylinderMesh_xaetp")
+surface_material_override/0 = SubResource("StandardMaterial3D_4tb5h")
+
+[node name="Canopy_Lower" type="MeshInstance3D" parent="." unique_id=1197830271]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6, 0)
+mesh = SubResource("CylinderMesh_7bv0s")
+surface_material_override/0 = SubResource("StandardMaterial3D_pep7m")
+
+[node name="Canopy_Middle" type="MeshInstance3D" parent="." unique_id=1380910055]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.8, 0)
+mesh = SubResource("CylinderMesh_7bv0s")
+surface_material_override/0 = SubResource("StandardMaterial3D_td6lr")
+
+[node name="Canopy_Upper" type="MeshInstance3D" parent="." unique_id=417262687]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 9.5, 0)
+mesh = SubResource("CylinderMesh_7bv0s")
+surface_material_override/0 = SubResource("StandardMaterial3D_bwfw4")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=945221020]
+transform = Transform3D(0.81915206, -0.24240388, 0.5198368, 0, 0.90630776, 0.42261827, -0.57357645, -0.34618863, 0.74240386, 12, 10, 15)

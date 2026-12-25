@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://crc3c2wx342bk"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_h2yge"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1bvp3"]
+albedo_color = Color(0.28627452, 0.2627451, 0.22745098, 1)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_lquwl"]
+radius = 0.65
+
+[node name="ForestRock" type="StaticBody3D" unique_id=1311816703]
+
+[node name="RockMesh" type="MeshInstance3D" parent="." unique_id=985730048]
+transform = Transform3D(1.2, 0, 0, 0, 0.65, 0, 0, 0, 0.9, 0, 0, 0)
+mesh = SubResource("SphereMesh_h2yge")
+surface_material_override/0 = SubResource("StandardMaterial3D_1bvp3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=467273767]
+shape = SubResource("SphereShape3D_lquwl")
